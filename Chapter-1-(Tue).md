@@ -31,23 +31,27 @@
 
 ### 1-2. How to Learn Deep Learning
 [Script]()
+    
 
 
     
 ### 2-1. The Software: PyTorch, fastai, and Jupyter (And Why It Doesn’t Matter)
 [Script]()
+    
 
 
 
 
 ### 2-2. Running Your First Notebook
 [Script]()
+    
 
 
 
 
 ### 3-1. What Is Machine Learning?
 [Script]()
+    
 
 
 
@@ -55,6 +59,7 @@
 
 ### 3-2. Limitations Inherent to ML
 [Script]()
+    
 
 
 
@@ -63,6 +68,7 @@
 
 ### 4-1. How Our Image Recognizer Works
 [Script]()
+    
 
 
 
@@ -71,6 +77,7 @@
 
 ### 4-2. What Our Image Recognizer Learned
 [Script]()
+    
 
 
 
@@ -79,6 +86,7 @@
 
 ### 5-1. Image Recognizers Can Tackle Non-Image Tasks
 [Script]()
+    
 
 
 
@@ -86,6 +94,7 @@
 
 ### 5-2. Deep Learning Is Not Just for Image Classification
 [Script]()
+    
 
 
 
@@ -94,6 +103,7 @@
 
 ### 6-1. Validation Sets and Test Sets
 [Script]()
+    
 
 
 
@@ -102,6 +112,7 @@
 
 ### 6-2. A Choose Your Own Adventure Moment
 [Script]()
+    
 
 
 
