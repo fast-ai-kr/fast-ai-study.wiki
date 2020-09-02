@@ -2,8 +2,8 @@
 
 | | Chapter | Page | Speaker 1 | Speaker 2 |
 |:-:|:-----:|:----:|:---------:|:---------:|
-|1|[Deep Learning Is for Everyone](https://github.com/lkeonwoo94/signup-req/wiki/Chapter-1-(Tue)_Script_1)|3|김혁|송석리|
-|1|[How to Learn Deep Learning](https://github.com/lkeonwoo94/signup-req/wiki/Chapter-1-(Tue)_Script_1)|12|김혁|송석리|
+|1|[Deep Learning Is for Everyone](https://github.com/fast-ai-kr/fast-ai-study/wiki/Chapter-1-(Tue)_Script_1)|3|김혁|송석리|
+|1|[How to Learn Deep Learning](https://github.com/fast-ai-kr/fast-ai-study/wiki/Chapter-1-(Tue)_Script_1)|12|김혁|송석리|
 |2|[The Software: PyTorch, fastai, and Jupyter (And Why It Doesn’t Matter)](#2-1)|12|김용현|김민철|
 |2|[Running Your First Notebook](#2-2)|20|김용현|김민철|
 |3|[What Is Machine Learning?](#3-1)|20|강인승| |
@@ -22,7 +22,7 @@
 
 ### 1-1. Deep Learning Is for Everyone
 ### 1-2. How to Learn Deep Learning
-[Script](https://github.com/lkeonwoo94/signup-req/wiki/Chapter-1-(Tue)_Script_1)
+[Script](https://github.com/fast-ai-kr/fast-ai-study/wiki/Chapter-1-(Tue)_Script_1)
 
     
 
