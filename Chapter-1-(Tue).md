@@ -4,8 +4,8 @@
 |:-:|:-----:|:----:|:---------:|:---------:|
 |1|[Deep Learning Is for Everyone](https://github.com/fast-ai-kr/fast-ai-study/wiki/Chapter-1-(Tue)_Script_1)|3|김혁|송석리|
 |1|[How to Learn Deep Learning](https://github.com/fast-ai-kr/fast-ai-study/wiki/Chapter-1-(Tue)_Script_1)|12|김혁|송석리|
-|2|[The Software: PyTorch, fastai, and Jupyter (And Why It Doesn’t Matter)](#2-1)|12|김용현|김민철|
-|2|[Running Your First Notebook](#2-2)|20|김용현|김민철|
+|2|[The Software: PyTorch, fastai, and Jupyter (And Why It Doesn’t Matter)](https://github.com/fast-ai-kr/fast-ai-study/wiki/Chapter-1-(Tue)_Script_2)|12|김용현|김민철|
+|2|[Running Your First Notebook](https://github.com/fast-ai-kr/fast-ai-study/wiki/Chapter-1-(Tue)_Script_2)|20|김용현|김민철|
 |3|[What Is Machine Learning?](#3-1)|20|강인승| |
 |3|[Limitations Inherent to ML](#3-2)|26|강인승| |
 |4|[How Our Image Recognizer Works](#4-1)|26|김지은| |
@@ -30,7 +30,7 @@
     
 ### 2-1. The Software: PyTorch, fastai, and Jupyter (And Why It Doesn’t Matter)
 ### 2-2. Running Your First Notebook
-[Script]()
+[Script](https://github.com/fast-ai-kr/fast-ai-study/wiki/Chapter-1-(Tue)_Script_2)
     
 
 
