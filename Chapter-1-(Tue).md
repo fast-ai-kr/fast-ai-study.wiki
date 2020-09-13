@@ -1,6 +1,6 @@
 # Presentation Table
 
-| | Chapter | Page | Speaker 1 | Speaker 2 |
+| | Part | Page | Speaker 1 | Speaker 2 |
 |:-:|:-----:|:----:|:---------:|:---------:|
 |1|[Deep Learning Is for Everyone](https://github.com/fast-ai-kr/fast-ai-study/wiki/Chapter-1-(Tue)_Script_1)|3|김혁|송석리|
 |1|[How to Learn Deep Learning](https://github.com/fast-ai-kr/fast-ai-study/wiki/Chapter-1-(Tue)_Script_1)|12|김혁|송석리|
