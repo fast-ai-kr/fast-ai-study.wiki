@@ -51,7 +51,7 @@ fast.ai 스터디 내용을 커뮤니티에서 발표해주시면 베스트!
 
 
 
-# Data archiving
+# 기록
 
 #### [Chapter 1(화)](https://github.com/fast-ai-kr/fast-ai-study/wiki/Chapter-1-(Tue))    
 #### Chapter 1(일)    
