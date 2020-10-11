@@ -61,4 +61,4 @@ fast.ai 스터디 내용을 커뮤니티에서 발표해주시면 베스트!
 #### Chapter 3(화)
 #### [Chapter 3(일)](https://github.com/fast-ai-kr/fast-ai-study/wiki/Chapter-3-(Sun))
 
-#### [Chapter 7(일)](https://github.com/fast-ai-kr/fast-ai-study/wiki/Chapter-7-(Sun))
+#### [Chapter 6(일)](https://github.com/fast-ai-kr/fast-ai-study/wiki/Chapter-6-(Sun))
